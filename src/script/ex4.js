@@ -1,8 +1,8 @@
 let lastId = 0;
 
 export let Tab = [
-  { id: ++lastId, nom: "Ali" },
-  { id: ++lastId, nom: "Sara" }
+  { id: ++lastId, nom: "rayssen" },
+  { id: ++lastId, nom: "salem" }
 ];
 
 export function addUser(nom) {

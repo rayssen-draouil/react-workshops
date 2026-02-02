@@ -1,0 +1,36 @@
+.test{
+    color: blue;
+}
+
+/* ColorBox styles */
+.color-box{
+    width: 120px;
+    height: 120px;
+    border: 3px solid #333;
+    border-radius: 4px;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.15);
+}
+
+.color-btn{
+    background: #0b84ff;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.color-btn:active{ transform: translateY(1px); }
+
+/* NotesManager styles */
+.notes-manager{ border: 1px solid #ddd; padding: 12px; border-radius: 6px; max-width: 420px; margin: 12px 0; }
+.notes-controls{ display:flex; gap:8px; align-items:center; }
+.notes-input{ flex:1; padding:6px 8px; border:1px solid #ccc; border-radius:4px; }
+.notes-add{ background:#28a745; color:#fff; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }
+.notes-error{ color:#c53030; margin-top:8px; }
+.notes-list ul{ list-style:none; padding:0; margin:8px 0; }
+.notes-list li{ display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px dashed #eee; }
+.note-value{ font-weight:600; }
+.note-delete{ background:#e03b3b; color:#fff; border:none; padding:4px 8px; border-radius:6px; cursor:pointer; }
+.notes-average{ margin-top:10px; }
+
